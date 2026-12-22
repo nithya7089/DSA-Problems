@@ -1117,4 +1117,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nithya7089/DSA-Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/nithya7089/DSA-Problems/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
