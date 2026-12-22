@@ -1122,4 +1122,5 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0175-combine-two-tables](https://github.com/nithya7089/DSA-Problems/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/nithya7089/DSA-Problems/tree/master/0181-employees-earning-more-than-their-managers) |
+| [0620-not-boring-movies](https://github.com/nithya7089/DSA-Problems/tree/master/0620-not-boring-movies) |
 <!---LeetCode Topics End-->
