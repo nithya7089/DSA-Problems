@@ -738,6 +738,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nithya7089/DSA-Problems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/nithya7089/DSA-Problems/tree/master/0278-first-bad-version) |
 | [0327-count-of-range-sum](https://github.com/nithya7089/DSA-Problems/tree/master/0327-count-of-range-sum) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/nithya7089/DSA-Problems/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/nithya7089/DSA-Problems/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
@@ -1132,4 +1133,8 @@ A collection of LeetCode questions to ace the coding interview!
 | [0181-employees-earning-more-than-their-managers](https://github.com/nithya7089/DSA-Problems/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0584-find-customer-referee](https://github.com/nithya7089/DSA-Problems/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/nithya7089/DSA-Problems/tree/master/0620-not-boring-movies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nithya7089/DSA-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
